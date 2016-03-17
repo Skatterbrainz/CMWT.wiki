@@ -1,3 +1,20 @@
+As of build 1603.16
+
+* Redesigned main landing pages to use grid/table layout
+* Added new "reports" landing page and menu bar entry
+* Updates to Collections, packages, users, devices
+* Added AD printers (under Tools)
+* Added Client Push Installation status summary (under Monitoring)
+* Added Office inventory summary (under Software)
+* Fixed bug in custom notes
+* Fixed bug in global search results (collections link was broken)
+* Added Notes to collection objects
+* Added AD Schema Attributes explorer (under Tools)
+* Added Applications and Deployment Types
+* Added Programs details for Packages
+* Fixed bug in "Add" collection member feature when dealing with User collections
+* Updated cmwt_db_setup.sql script to include "Tasks" and "EventLog" tables (for future use)
+
 As of build 1603.15...
 
 ConfigMgr Site Features
