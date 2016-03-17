@@ -1,0 +1,8 @@
+CMWT is built on a simple model of using two pipelines for interfacing with the Configuration Manager data store:
+
+* ADO / SQL for read operations
+* WBEM for change operations
+
+Most interface tools are modeled on using the SMS Provider (WMI/WBEM) for both read and change operations, however, my testing has shown that read operations are faster via ADO, and incur fewer memory spikes on the WMI provider process at the receiving end.  And since there are many more read operations performed than change operations, it makes sense.  If anyone has information to prove this incorrect, please let me know?  I do not claim to write things in stone, so if there's a better way, I'll try it.
+
+As for ASP vs. ASP.NET or MVC, etc. I really don't care.  ASP works.  There are plenty of web sites in use today, even some owned by Microsoft, which use ASP.  I'm not running eBay or Facebook with this, so process threading and load balancing are not serious concerns.  Most shops have (relatively) very few SCCM admins on staff, so the aggregate traffic load is not likely anywhere close to that of, say, an intranet portal or SharePoint site.  Even under normal repetition test loading (spastic, over-caffeinated, meth-head mouse clicking with hysterical laughter) the processor and memory load is minimal.  Even on a test server with as little as 4 GB of memory.  As the main page states, it's pretty "lightweight" on overhead demands.
