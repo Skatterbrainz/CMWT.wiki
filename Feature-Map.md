@@ -1,3 +1,16 @@
+As of build 1603.18
+
+* Reports page items moved to Monitoring
+* Reports page replaced with "AD Tools"
+* Added activity logging with global controls (partially implemented)
+* Added AD account management tools (via external SQL and script)
+* Added CM Web Reporting link from the Reports landing page
+* New standard page header with Print button
+* Cleaned up code
+* Added new reports for devices by manufacturer, model, form factor, etc.
+* Added more property selections on Device view (dropdown list)
+* Improved auto-linking of table values 
+
 As of build 1603.16
 
 * Redesigned main landing pages to use grid/table layout
