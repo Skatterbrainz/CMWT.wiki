@@ -1,3 +1,22 @@
+As of build 1603.21
+
+* MAJOR OVERHAUL of page coding process (more ASP, less raw HTML)
+* New functions and subs added to _cmwt.asp
+* Retired: _header.asp, _menubar.asp, _footer.asp 
+* Added custom char delimiter setting in _config.asp
+* Fixed permissions filtering on CMWT Diagnostics report page
+* Moved AD account modification processing into ADSI/LDAP via ASP rather than offline SQL/PowerShell
+* Fixed layout issues on software.asp and tools.asp
+* Preceding line item requires some changes to the _config.txt file entries
+* Multiple bug fixes
+* Removed all use of Canvas JS library and chart modules (can be added back if requested)
+* Fixed variable scope issues within global.asa file
+* Added feature to devices.asp to add multiple devices to a collection
+* Fixed issues with verifying existing collection membership before adding new resources
+* Completed work on ie and office install reports
+* Added reports for ADK and ADK components
+* Added client installation summary report
+
 As of build 1603.18
 
 * Reports page items moved to Monitoring
