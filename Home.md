@@ -1,4 +1,14 @@
-Welcome to the cmwt wiki!
+# Welcome to the cmwt wiki!
+
+## UPDATE: March 24, 2016...
+
+I need to make a decision on this project by April 1, 2016, in order to plan ahead for maintaining this or letting it go.  However, my only means for determining this is using community feedback.  If you have comments, questions, suggestions, complaints, whatever, please let me know? If you can't share your thoughts here, email me at ds0934 (at) gmail.com
+
+## UPDATE: March 21, 2016...
+
+Latest build is 1603.21 and that will remain the latest (and only recommended) version for you to try.  Ignore the others.  I just haven't been able to remove them yet.
+
+---------------------------
 
 Roadmap:  Still in flux.  Hopefully, it will expand to provide enough capabilities via the interface to reduce the deployment footprint required for maintaining a site via the admin console.
 
