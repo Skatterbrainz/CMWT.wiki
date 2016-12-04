@@ -1,5 +1,10 @@
 # Welcome to the cmwt wiki!
 
+## UPDATE: December 3, 2016...
+
+Massive overhaul.  All new code.  New UI.  New everything.  I even wore new underwear while working on it.
+Note: For existing 2016.11.xx.xx users - the scripts folder contains a new SQL script to add a "reports" table to the CMWT database.  This is for the new custom reports feature.  If you are installing CMWT new (or first time, etc.) you don't need to run that script, the code has been merged with the cmwt_db_setup.sql script as well.
+
 ## UPDATE: April 7, 2016...
 
 More work has been done since 1603.21 and will be uploaded as soon as it goes through testing.
