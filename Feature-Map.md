@@ -1,4 +1,4 @@
-Build 2016.12.04.01
+## Build 2016.12.05.01
 
 * Added Search
 * Added Software Applications Inventory Browsing
@@ -7,13 +7,16 @@ Build 2016.12.04.01
 * Added Database Index Defragmenting
 * Added Console Event Logging
 * Added Console Event Log Management
+* Added VM Hosts report
+* Added Software Files and Duplicate Files options to Device drop-down menu
+* Added Deployments and Deployments Summary
 * Numerous bug fixes across multiple files (including the global.asa bug)
 
-Build 2016.12.03.01 
+## Build 2016.12.03.01 
 
 * All previous updates have been rolled into this build
 
-Future Plans:
+## Future Plans:
 
 * Expand global search features to suit other aspects of SCCM and AD
 * Attach custom notes to anything in the portal (ConfigMgr or AD objects)
