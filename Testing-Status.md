@@ -1,12 +1,20 @@
-Tested on the following platforms:
+## Configuration Manager Versions:
 
-* Windows Server 2008 R2
-* Windows Server 2012 R2
-* System Center Configuration Manager 2012 R2
-* System Center Configuration Manager 1511
-* System Center Configuration Manager 1602
-* SQL Server 2012 SP2
-* SQL Server 2014 SP1
+* 2012 R2 SP1
+* 1511
+* 1606
+* 1610
+
+## Windows Server (Host) Versions:
+
+* 2012 R2 Datacenter
+
+## SQL Server Versions:
+
+* 2014 SP1
+
+## Web Browsers:
+
 * Internet Explorer 11
-* Chrome 47
-* Microsoft Edge (up to Windows 10 14279.rs1)
+* Chrome 54
+* Microsoft Edge (up to Windows 10 14971)
