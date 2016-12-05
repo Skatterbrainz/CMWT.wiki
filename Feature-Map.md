@@ -1,6 +1,7 @@
 Build 2016.12.04.01
 
 * Added Search
+* Added Software Applications Inventory Browsing
 * Added Client Summary Reports
 * Added Database Index Fragmentation Report
 * Added Database Index Defragmenting
