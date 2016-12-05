@@ -18,6 +18,7 @@
 
 ## Future Plans:
 
+* Tuning of SQL statements to improve performance
 * Expand global search features to suit other aspects of SCCM and AD
 * Attach custom notes to anything in the portal (ConfigMgr or AD objects)
 * Incorporate more SCCM features, where it makes sense
