@@ -1,8 +1,8 @@
 # Welcome to the CMWT wiki!
 
-## UPDATE: December 4, 2016...
+## UPDATE: December 5, 2016...
 
-Lots of updates and additions, as well as bug fixes.  Refer to the Feature Map page on the Wiki for more information.
+Build 2016.12.05.01 contains a lot of updates and additions, as well as bug fixes.  Refer to the Feature Map page on the Wiki for more information.
 
 ## UPDATE: December 3, 2016...
 
