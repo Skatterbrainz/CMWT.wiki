@@ -32,3 +32,11 @@
 
     Yes, but it's wide open to community input.
 
+9. What tools were used to build this crap?
+
+    Notepad++, PowerPoint (for the little graphic icons), and a functional SCCM site
+
+10. Is CMWT fully documented?
+
+    Not yet.  Function and Sub headings have been placed, but not completely filled-out.
+    When I get time (and sleep) I will go through and finish that after the bulk of the features are ready.
