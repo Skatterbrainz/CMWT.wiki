@@ -40,3 +40,15 @@
 
     Not yet.  Function and Sub headings have been placed, but not completely filled-out.
     When I get time (and sleep) I will go through and finish that after the bulk of the features are ready.
+
+11. What if I start seeing performance impacts from CMWT?
+
+    Review your SCCM site server configuration and make sure it complies with Microsoft's stated recommendations
+    for system requirements (processor, memory, disks, software, etc.).
+    
+    If you notice that doing a manual IIS application pool recycle improves the performance, consider setting a 
+    lower value on the automatic Recycling in IIS.  To do this, right-click on the CMWT application pool and 
+    click Recycling..., and bump the number of minutes down to something like 60 (one hour).  Not really a "fix"
+    but more of a band aid.  Please report this to me if you run into it often?
+
+Thank you!
