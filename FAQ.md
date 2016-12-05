@@ -2,33 +2,33 @@
 
 1. What is CMWT?
 
-CMWT is short for "Configuration Manager Web Tools".  It is a web-interface to a Microsoft System Center Configuration Manager (SCCM) site, to augment the fat-client Administration Console provided by SCCM.  It is not intended to replace the console, only to offload common tasks for easier access (and some additional features).  It also provides features to manage Active Directory objects such as Users, Groups, and provides reporting for domain objects, containers, OU's, domain controllers, and schema attributes.
+    CMWT is short for "Configuration Manager Web Tools".  It is a web-interface to a Microsoft System Center Configuration Manager (SCCM) site, to augment the fat-client Administration Console provided by SCCM.  It is not intended to replace the console, only to offload common tasks for easier access (and some additional features).  It also provides features to manage Active Directory objects such as Users, Groups, and provides reporting for domain objects, containers, OU's, domain controllers, and schema attributes.
 
 2. How is CMWT developed?
 
-CMWT is written in Active Server Pages (ASP) using VBScript, XHTML, Javascript, and CSS. It leverages other API's such as ADO/SQL, ADSI/LDAP, WMI, and Windows Scripting Host.
+    CMWT is written in Active Server Pages (ASP) using VBScript, XHTML, Javascript, and CSS. It leverages other API's such as ADO/SQL, ADSI/LDAP, WMI, and Windows Scripting Host.
 
 3. Why ASP?
 
-Why not?  It still works.
+    Why not?  It still works.
 
 4. Does CMWT add noticeable impact on SCCM site performance?
 
-No.
+    No.
 
 5. How does CMWT connect with SCCM and Active Directory?
 
-With regards to SCCM, CMWT uses SQL for all read operations, and WMI (SMS Provider) for all write operations.  For Active Directory read and write operations, CMWT uses direct ADSI/Secure-LDAP.
+    With regards to SCCM, CMWT uses SQL for all read operations, and WMI (SMS Provider) for all write operations.  For Active Directory read and write operations, CMWT uses direct ADSI/Secure-LDAP.
 
 6. Is CMWT Open Source?  If so, under what type of license?
 
-Yes. MIT.
+    Yes. MIT.
 
 7. Is there any warranty or support coverage?
 
-No.  I still have a day job.
+    No.  I still have a day job.
 
 8. Is there a road map for future updates or changes?
 
-Yes, but it's wide open to community input.
+    Yes, but it's wide open to community input.
 
