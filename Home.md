@@ -1,8 +1,8 @@
 # Welcome to the CMWT wiki!
 
-## UPDATE: December 5, 2016...
+## UPDATE: December 9, 2016...
 
-Build 2016.12.05.01 contains a lot of updates and additions, as well as bug fixes.  Refer to the Feature Map page on the Wiki for more information.
+ZIP packages have been moved to the repo "cmwt_download" to keep them separate from the source files.  I will be doing some major cleanup on this Git repo soon. It's become a mess.  I apologize for the hassle.
 
 ## UPDATE: December 3, 2016...
 
