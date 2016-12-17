@@ -26,7 +26,7 @@
 
 7. Is there any warranty or support coverage?
 
-    No.  I still have a day job.
+    No.  I still have a day job.  However, if you email me I usually respond within a few hours or a business day at the longest.  I don't have any intention of leaving you alone with a problem that prevents you from using CMWT as it was intended, but I can't provide immediate response guarantees either.
 
 8. Is there a road map for future updates or changes?
 
@@ -34,7 +34,7 @@
 
 9. What tools were used to build this crap?
 
-    Notepad++, PowerPoint (for the little graphic icons), and a functional SCCM site
+    Notepad++, PowerPoint (for the little graphic icons), and a functional SCCM site.
 
 10. Is CMWT fully documented?
 
@@ -50,5 +50,11 @@
     lower value on the automatic Recycling in IIS.  To do this, right-click on the CMWT application pool and 
     click Recycling..., and bump the number of minutes down to something like 60 (one hour).  Not really a "fix"
     but more of a band aid.  Please report this to me if you run into it often?
+
+12. What future plans exist for CMWT?
+
+    Who knows. That's part of the excitement.  In the short-term, I will continue adding and improving features, 
+    fixing bugs and will soon work on cleaning up the code.  Then documentation is after that.  In the long-term,
+    I really don't know.  Maybe, if time permits, convert it to an ASP.NET project.  But I need to win the lottery first.
 
 Thank you!
