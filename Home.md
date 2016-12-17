@@ -1,4 +1,5 @@
 # Welcome to the CMWT wiki!
+![](https://skatterbrainz.files.wordpress.com/2016/12/cmwtlogo5.png)
 
 ## UPDATE: Build 2016.12.16.01 Posted
 
