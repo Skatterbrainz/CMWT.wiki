@@ -1,3 +1,14 @@
+## Build 2016.12.16.01
+
+* Collection Tools, Collection Member Copy/Move/Remove
+* Client Tools for IE enabled
+* New SQL Report builder and execution features
+* New drill-downs for Software Updates, Task Sequences, Boot Images, and more
+* Improved home page
+* AD Tools updates
+* Reorganized Reports to move them to their respective landing pages
+* much much more
+
 ## Build 2016.12.05.01
 
 * Added Search
