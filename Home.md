@@ -1,11 +1,12 @@
 # Welcome to the CMWT wiki!
 
-## UPDATE: December 9, 2016...
+## UPDATE: Build 2016.12.16.01 Posted
 
-ZIP packages have been moved to the repo "cmwt_download" to keep them separate from the source files.  I will be doing some major cleanup on this Git repo soon. It's become a mess.  I apologize for the hassle.
+A lot of bug fixes, feature updates, performance updates, and update updates.  Why update updates?  Why not?  That's why.  Or that's why why not why, not.  Or why.  I lost track.
 
-## UPDATE: December 3, 2016...
+For the list of requested enhancements, bug reports and fixes, and change requests, click on Issues.
 
-Massive overhaul.  All new code.  New UI.  New everything.  I even wore new underwear while working on it.
-Note: For existing 2016.11.xx.xx users - the scripts folder contains a new SQL script to add a "reports" table to the CMWT database.  This is for the new custom reports feature.  If you are installing CMWT new (or first time, etc.) you don't need to run that script, the code has been merged with the cmwt_db_setup.sql script as well.
+For information about CMWT click on Wiki.
+
+### Download the latest CMWT package at https://github.com/Skatterbrainz/cmwt_download
 
