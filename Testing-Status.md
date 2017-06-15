@@ -5,6 +5,8 @@
 * 1602
 * 1606
 * 1610
+* 1702
+* 1705
 
 ## Windows Server (Host) Versions:
 
@@ -20,4 +22,4 @@
 
 * Internet Explorer 11
 * Chrome 54
-* Microsoft Edge (up to Windows 10 1607 build 14986)
+* Microsoft Edge (up to Windows 10 1703)
