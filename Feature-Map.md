@@ -1,3 +1,7 @@
+## Build 2017.06.12.01
+
+* Lots of work has been done since 2016 to provide a better (more logical) and intuitive organization to the pages and links.  The features have also been more tightly integrated.  There are way, way fewer bugs than previous builds, but a few may still remain ( please report them using the "Issues" tracker ).
+
 ## Build 2016.12.16.01
 
 * Collection Tools, Collection Member Copy/Move/Remove
